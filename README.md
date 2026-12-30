@@ -1,4 +1,10 @@
-# Estoque Seguro
+# Estoque Seguro — API Transacional de Reserva de Estoque
+
+[![CI](https://github.com/geovanesantiago789/estoque-seguro/actions/workflows/ci.yml/badge.svg)](https://github.com/geovanesantiago789/estoque-seguro/actions/workflows/ci.yml)
+![Node.js 24](https://img.shields.io/badge/Node.js-24%20Zero--Dependencies-339933?logo=nodedotjs&logoColor=white)
+![SQLite WAL](https://img.shields.io/badge/SQLite-WAL%20%2B%20BEGIN%20IMMEDIATE-003B57?logo=sqlite&logoColor=white)
+![Concurrency](https://img.shields.io/badge/Guarantees-Idempotency--Key%20%7C%20Race--Safe-0EA5E9)
+
 
 API REST para reservar estoque no checkout. Reservas com vários SKUs são aplicadas em uma única transação. Se faltar saldo para um item, o pedido inteiro é revertido. A confirmação baixa o saldo físico e o cancelamento libera a quantidade reservada.
 
